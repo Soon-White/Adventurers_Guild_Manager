@@ -79,3 +79,7 @@ Galaxy S25 Ultra 실제 기기의 홈 화면 설치와 OS 백그라운드 복귀
 
 - 지정 커밋 메시지는 `feat: implement adventurer guild manager v0.1.0`이다. [main 커밋 기록](https://github.com/Soon-White/Adventurers_Guild_Manager/commits/main/)
 - [게임 주소](https://soon-white.github.io/Adventurers_Guild_Manager/) · [배포 워크플로의 실행 상태](https://github.com/Soon-White/Adventurers_Guild_Manager/actions/workflows/pages.yml)
+
+- 로컬 구현 커밋은 `e547b4867002057b49f72243b6243a60451f7ed9`이다.
+- 원격 `main`에서 확인한 커밋은 초기 커밋 `a24f7b9399da99f400f7331e87958315bfcaf278`이다. 현재 연동에서 Git 푸시, GitHub 커넥터 쓰기와 Pages 활성화 요청이 HTTP 403으로 거부되었다. 공개 게임 주소는 HTTP 404를 반환했다. 빌드와 서비스 워커는 Cloud 미리보기 서버에서 HTTP 응답을 확인했다.
+- [게임 저장소 접근 관리](https://github.com/settings/installations/172472326)에서 전용 게임 저장소를 포함하도록 설정한 뒤 푸시를 다시 시도한다. Pages의 Source가 설정되어 있지 않으면 저장소의 **Settings → Pages → Build and deployment → Source → GitHub Actions**에서 선택한다.
